@@ -1,20 +1,20 @@
 {
-  "name": "xdsl",
-  "package": "xdsl",
-  "version": "1.0.0",
-  "title": "مكتبة xdsl — مكتبة benchmarks للغة APL للغة APL",
-  "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
-  "entry": "xdsl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xdsl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xdsl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xdsl"
+ "name": "xdsl",
+ "package": "xdsl",
+ "version": "1.0.0",
+ "title": "مكتبة xdsl للغة APL",
+ "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
+ "entry": "xdsl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xdsl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xdsl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xdsl"
 }
