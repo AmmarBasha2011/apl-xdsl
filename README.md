@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة xdsl للغة APL
 
 مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `benchmarks`.
